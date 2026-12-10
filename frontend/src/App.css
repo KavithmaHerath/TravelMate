@@ -5,7 +5,7 @@
 
 /* Ensure the application occupies at least the full viewport height */
 .app {
-    min-height: 100vh;
+    min-height: 100vh; 
 }
 
 /* =========================================
