@@ -1,12 +1,16 @@
-## 🌍 TravelMate – Travel Planning & Destination Discovery Platform
+## TravelMate – Travel Planning & Destination Discovery Platform
 
-\<p align="center">   \<img src="Travelmate.png" alt="TravelMate Application Preview" width="100%"> \</p>
+<p align="center">
+  <img src="./Travelmate.png" alt="TravelMate Application Preview" width="100%">
+</p>
 
-\<p align="center">   \<strong>Discover. Explore. Compare. Plan Your Journey.\</strong> \</p>
+<p align="center">
+  <strong>Discover. Explore. Compare. Plan Your Journey.</strong>
+</p>
 
-\<p align="center">   A full-stack travel planning platform that empowers users to discover Sri Lankan destinations, explore travel opportunities, and create personalized travel experiences.
-
-\</p>
+<p align="center">
+  A full-stack travel planning platform that empowers users to discover Sri Lankan destinations, explore travel opportunities, and create personalized travel experiences.
+</p>
 
 ---
 
@@ -107,6 +111,10 @@ TravelMate uses **MySQL** as its relational database management system to store 
 
 **Kavithma Herath**
 
+## TravelMate – Travel Planning & Destination Discovery Platform
+
 ---
 
-\<p align="center">   \<strong>🌍 TravelMate – Discover Sri Lanka, One Destination at a Time.\</strong> \</p>
+<p align="center">
+  <strong>🌍 TravelMate – Discover Sri Lanka, One Destination at a Time.</strong>
+</p>
