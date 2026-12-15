@@ -1,7 +1,11 @@
 ## TravelMate – Travel Planning & Destination Discovery Platform
 
 <p align="center">
-  <img src="./Travelmate.png" alt="TravelMate Application Preview" width="800">
+  <a href="./Travelmate.webp">
+    <img src="./Travelmate.webp"
+         alt="TravelMate Application Preview"
+         width="100%">
+  </a>
 </p>
 
 <p align="center">
