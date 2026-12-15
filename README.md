@@ -111,7 +111,7 @@ TravelMate uses **MySQL** as its relational database management system to store 
 
 **Kavithma Herath**
 
-## TravelMate – Travel Planning & Destination Discovery Platform
+### TravelMate – Travel Planning & Destination Discovery Platform
 
 ---
 
