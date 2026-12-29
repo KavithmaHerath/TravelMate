@@ -1,4 +1,4 @@
-# Travelmate - Sri Lankan Tourism Web Platform
+# Travelmate - Sri Lankan Tourism Platform
 
 <p align="center">
   <img src="./Travelmate_home.png" alt="TravelMate Application Preview" width="100%">
@@ -113,13 +113,13 @@ TravelMate/
 
 **Kavithma Herath**
 
-Travelmate - Sri Lankan Tourism Web Platform
+Travelmate - Sri Lankan Tourism Platform
 ---
 
 <p align="center">
   <strong>TravelMate</strong>
   <br>
-  <sub>Discover Sri Lanka. Experience more.</sub>
+  <p>Discover Sri Lanka. Experience more.</p>
   <br><br>
   Made with passion for Sri Lankan tourism.
 </p>
