@@ -1,21 +1,14 @@
 # Travelmate - Sri Lankan Tourism Web Platform
 
-\<p align="center">
-&#x20; \<img src="./Travelmate_home.png" alt="TravelMate Platform Preview" width="100%">
-\</p>
+<p align="center">
+  <img src="./Travelmate_home.png" alt="TravelMate Application Preview" width="100%">
+</p>
 
-\<h3 align="center">Your Journey. Your Way.\</h3>
+<h3 align="center">Your Journey. Your Way.</h3>
 
-\<p align="center">
-&#x20; Discover extraordinary places, explore local attractions, compare destinations, and build your next journey — all in one place.
-\</p>
-
-\<p align="center">
-&#x20; \<img src="[https://img.shields.io/badge/React-20232A?style=flat&logo=react&logoColor=61DAFB](https://img.shields.io/badge/React-20232A?style=flat\&logo=react\&logoColor=61DAFB)" />
-&#x20; \<img src="[https://img.shields.io/badge/Node.js-43853D?style=flat&logo=node.js&logoColor=white](https://img.shields.io/badge/Node.js-43853D?style=flat\&logo=node.js\&logoColor=white)" />
-&#x20; \<img src="[https://img.shields.io/badge/Express.js-000000?style=flat&logo=express&logoColor=white](https://img.shields.io/badge/Express.js-000000?style=flat\&logo=express\&logoColor=white)" />
-&#x20; \<img src="[https://img.shields.io/badge/MySQL-4479A1?style=flat&logo=mysql&logoColor=white](https://img.shields.io/badge/MySQL-4479A1?style=flat\&logo=mysql\&logoColor=white)" />
-\</p>
+<p align="center">
+  Discover Sri Lanka's most captivating destinations and create unforgettable travel experiences.
+</p>
 
 ---
 
@@ -123,4 +116,10 @@ TravelMate/
 Travelmate - Sri Lankan Tourism Web Platform
 ---
 
-\<p align="center">   \<strong>TravelMate\</strong>   \<br>   \<sub>Discover the island. Experience the journey.\</sub>   \<br>\<br>   Made with passion for exploring Sri Lanka. \</p>
+<p align="center">
+  <strong>TravelMate</strong>
+  <br>
+  <sub>Discover Sri Lanka. Experience more.</sub>
+  <br><br>
+  Made with passion for Sri Lankan tourism.
+</p>
