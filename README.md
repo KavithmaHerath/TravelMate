@@ -1,63 +1,78 @@
-## TravelMate – Travel Planning & Destination Discovery Platform
+# Travelmate - Sri Lankan Tourism Web Platform
 
-<p align="center">
-  <img src="./Travelmate_home.png" alt="TravelMate Application Preview" width="100%">
-</p>
+\<p align="center">
+&#x20; \<img src="./Travelmate_home.png" alt="TravelMate Platform Preview" width="100%">
+\</p>
 
-<p align="center">
-  <strong>Discover. Explore. Compare. Plan Your Journey.</strong>
-</p>
+\<h3 align="center">Your Journey. Your Way.\</h3>
 
-<p align="center">
-  A full-stack travel planning platform that empowers users to discover Sri Lankan destinations, explore travel opportunities, and create personalized travel experiences.
-</p>
+\<p align="center">
+&#x20; Discover extraordinary places, explore local attractions, compare destinations, and build your next journey — all in one place.
+\</p>
+
+\<p align="center">
+&#x20; \<img src="[https://img.shields.io/badge/React-20232A?style=flat&logo=react&logoColor=61DAFB](https://img.shields.io/badge/React-20232A?style=flat\&logo=react\&logoColor=61DAFB)" />
+&#x20; \<img src="[https://img.shields.io/badge/Node.js-43853D?style=flat&logo=node.js&logoColor=white](https://img.shields.io/badge/Node.js-43853D?style=flat\&logo=node.js\&logoColor=white)" />
+&#x20; \<img src="[https://img.shields.io/badge/Express.js-000000?style=flat&logo=express&logoColor=white](https://img.shields.io/badge/Express.js-000000?style=flat\&logo=express\&logoColor=white)" />
+&#x20; \<img src="[https://img.shields.io/badge/MySQL-4479A1?style=flat&logo=mysql&logoColor=white](https://img.shields.io/badge/MySQL-4479A1?style=flat\&logo=mysql\&logoColor=white)" />
+\</p>
 
 ---
 
-## 📌 Overview
+## About TravelMate
 
-**TravelMate** is a full-stack travel planning and destination discovery platform developed to simplify the way users explore and plan trips across Sri Lanka.
+**TravelMate** is a full-stack tourism and travel discovery platform built to showcase the beauty of Sri Lanka and simplify the way people plan their journeys.
 
-The platform brings destination exploration, advanced search, destination comparison, and personalized itinerary management together in one centralized application, helping users make informed travel decisions and organize their journeys efficiently.
+Whether discovering hidden attractions, exploring iconic destinations, or organizing a personalized trip, TravelMate brings essential travel discovery and planning tools together in a single digital experience.
 
-## ✨ Key Features
+The platform connects destination exploration with practical travel planning, helping users turn their travel interests into organized journeys.
 
-- 🗺️ **Destination Discovery & Details** – Explore Sri Lankan tourist attractions through detailed destination information, descriptions, locations, and photographs.
-- 🔍 **Advanced Search & Filtering** – Discover destinations based on location, categories, and travel preferences.
-- ⚖️ **Destination Comparison** – Compare multiple destinations based on their key features to support informed travel decisions.
-- 📅 **Personalized Itinerary Management** – Create, customize, organize, and manage travel itineraries based on selected destinations.
-- ❤️ **Saved Destinations & User Profiles** – Save favorite destinations, manage personal information, and access personalized travel plans.
-- 🔐 **Authentication & Account Management** – Secure user registration, login, and account access.
-- 📱 **Responsive User Experience** – Access travel discovery and planning features through a clean, user-friendly interface across different devices.
 
-## 🛠️ Technologies Used
+## Key Features
 
-| Category        | Technologies              |
-| :-------------- | :------------------------ |
-| Frontend        | React.js, JavaScript, CSS |
-| Backend         | Node.js, Express.js       |
-| Database        | MySQL                     |
-| Communication   | REST APIs                 |
-| Version Control | Git and GitHub            |
+| Feature              | Description                                               |
+| -------------------- | --------------------------------------------------------- |
+| Explore Destinations | Discover tourist attractions and places across Sri Lanka. |
+| Search & Discover    | Find destinations by location and category.               |
+| Compare Places       | Evaluate destinations side by side.                       |
+| Plan Your Journey    | Create and organize personalized itineraries.             |
+| Save Favorites       | Keep interesting destinations in one place.               |
+| Manage Your Account  | Register, log in, and manage personal information.        |
 
-## 🏗️ System Architecture
 
-TravelMate follows a client-server architecture connecting the frontend, backend, and relational database.
+## Technology Stack
+
+| Layer             | Technologies              |
+| ----------------- | ------------------------- |
+| Frontend          | React.js, JavaScript, CSS |
+| Backend           | Node.js, Express.js       |
+| Database          | MySQL                     |
+| Communication     | RESTful APIs              |
+| Development Tools | Git, GitHub               |
+
+
+## Architecture
+
+TravelMate uses a client-server architecture with a React frontend, an Express backend, and a MySQL relational database.
 
 ```text
-       REACT FRONTEND
-             |
-             v
-       REST APIs
-             |
-             v
-     NODE.JS / EXPRESS
-             |
-             v
-       MYSQL DATABASE
+       PRESENTATION LAYER
+            React.js
+                |
+                v
+          REST API LAYER
+                |
+                v
+        APPLICATION LAYER
+        Node.js + Express
+                |
+                v
+           DATA LAYER
+              MySQL
 ```
 
-## 📂 Project Structure
+
+## Project Structure
 
 ```text
 TravelMate/
@@ -78,43 +93,34 @@ TravelMate/
 │   │   └── main.jsx
 │   └── package.json
 │
-├── Travelmate.png
+├── Travelmate_home.png
 ├── .gitignore
 └── README.md
 ```
 
-## 🗄️ Database
+## Project Objectives
 
-TravelMate uses **MySQL** as its relational database management system to store and manage:
+- Promote Sri Lanka's tourist destinations and cultural attractions.
+- Provide a centralized platform for discovering and exploring destinations.
+- Enable users to search, filter, and compare tourist attractions.
+- Simplify personalized travel planning and itinerary management.
+- Enhance the travel experience for local and international visitors.
 
-- User accounts and authentication information.
-- Tourist destinations and their details.
-- Saved destinations and user preferences.
-- Travel itineraries and associated destinations.
+  
+## Future Development 
 
-## 🎯 Project Objectives
+- Interactive destination maps and navigation.
+- Travel routes and distance information.
+- Live weather updates.
+- Personalized destination recommendations.
+- Travel budget estimation.
 
-- Centralize Sri Lankan destination discovery and travel planning.
-- Provide structured and accessible tourist destination information.
-- Enable meaningful destination comparisons to support travel decisions.
-- Simplify personalized itinerary creation and organization.
-- Enhance the overall travel planning experience through an integrated digital platform.
 
-## 🚀 Future Enhancements
-
-- Interactive maps and route planning.
-- Real-time weather information.
-- Intelligent destination recommendations.
-- Estimated travel costs and budget planning.
-
-## 👩‍💻 Author
+## Author
 
 **Kavithma Herath**
 
-### TravelMate – Travel Planning & Destination Discovery Platform
-
+Travelmate - Sri Lankan Tourism Web Platform
 ---
 
-<p align="center">
-  <strong>🌍 TravelMate – Discover Sri Lanka, One Destination at a Time.</strong>
-</p>
+\<p align="center">   \<strong>TravelMate\</strong>   \<br>   \<sub>Discover the island. Experience the journey.\</sub>   \<br>\<br>   Made with passion for exploring Sri Lanka. \</p>
