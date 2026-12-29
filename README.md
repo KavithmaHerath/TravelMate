@@ -119,7 +119,7 @@ Travelmate - Sri Lankan Tourism Platform
 <p align="center">
   <strong>TravelMate</strong>
   <br>
-  <p>Discover Sri Lanka. Experience more.</p>
+  <sub>Discover Sri Lanka. Experience more.</sub>
   <br><br>
   Made with passion for Sri Lankan tourism.
 </p>
